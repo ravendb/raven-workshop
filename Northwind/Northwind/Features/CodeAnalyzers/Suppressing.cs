@@ -7,7 +7,7 @@
 //   1. #pragma warning disable/restore RVNxxx  - for a few lines
 //   2. [SuppressMessage("Usage", "RVNxxx")]    - for a whole method or class
 //   3. .editorconfig                           - to change the severity for a folder or project
-//                                                (see .editorconfig in this folder and README.md)
+//                                                (see .editorconfig in this folder)
 //
 // #pragma and [SuppressMessage] work for any severity, so they also apply to the
 // shipped Info default.
