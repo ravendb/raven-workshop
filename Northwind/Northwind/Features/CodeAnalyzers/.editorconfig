@@ -1,0 +1,26 @@
+# RavenDB Roslyn analyzers (RVN001-RVN015) ship with RavenDB.Client at Info severity:
+# they show up as subtle hints in the IDE and are not printed by `dotnet build`.
+#
+# This file is scoped to the CodeAnalyzers feature folder only. It promotes every rule
+# to Warning, so the examples get real squiggles and show up in the build output.
+# The rest of the workshop keeps the shipped Info default.
+#
+# To do the same for a whole project, put these lines in the .editorconfig at the
+# root of your repository (or in a .globalconfig file).
+
+[*.cs]
+dotnet_diagnostic.RVN001.severity = warning
+dotnet_diagnostic.RVN002.severity = warning
+dotnet_diagnostic.RVN003.severity = warning
+dotnet_diagnostic.RVN004.severity = warning
+dotnet_diagnostic.RVN005.severity = warning
+dotnet_diagnostic.RVN006.severity = warning
+dotnet_diagnostic.RVN007.severity = warning
+dotnet_diagnostic.RVN008.severity = warning
+dotnet_diagnostic.RVN009.severity = warning
+dotnet_diagnostic.RVN010.severity = warning
+dotnet_diagnostic.RVN011.severity = warning
+dotnet_diagnostic.RVN012.severity = warning
+dotnet_diagnostic.RVN013.severity = warning
+dotnet_diagnostic.RVN014.severity = warning
+dotnet_diagnostic.RVN015.severity = warning
