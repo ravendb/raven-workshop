@@ -1,8 +1,7 @@
-﻿namespace NorthwindApi.Models.ValueObject
+﻿namespace NorthwindApi.Models.ValueObject;
+
+public class Contact
 {
-    public class Contact
-    {
-        public string Name { get; set; }
-        public string Title { get; set; }
-    }
+    public string Name { get; set; }
+    public string Title { get; set; }
 }

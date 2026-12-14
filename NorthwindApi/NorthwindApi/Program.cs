@@ -13,7 +13,7 @@ builder.Services.AddSingleton<IDocumentStore>(ctx =>
 {
     var store = new DocumentStore
     {
-        Urls = new string[] { "http://127.0.0.1:8080/" },
+        Urls = ["http://127.0.0.1:8080/"],
         Database = "demo"
     };
 
