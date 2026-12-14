@@ -8,19 +8,12 @@ namespace NorthwindApi.Controllers;
 
 [ApiController]
 [Route("[controller]")]
-public class OrdersController : ControllerBase
+public class OrdersController(IDocumentStore store) : ControllerBase
 {
-    private readonly IDocumentStore _store;
-
-    public OrdersController(IDocumentStore store)
-    {
-        _store = store;
-    }
-
     [HttpGet]
     public AsyncQueryResult<Order> Get()
     {
-        IAsyncDocumentSession session = _store.OpenAsyncSession();
+        IAsyncDocumentSession session = store.OpenAsyncSession();
 
         var query = session.Advanced.AsyncDocumentQuery<Order>(collectionName: "Orders");
 
